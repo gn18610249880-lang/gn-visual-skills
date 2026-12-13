@@ -1,10 +1,10 @@
 # GN 视觉创作技能集
 
-四个可以单独安装的 AI 视觉创作技能，收录 **10 张作品与参考样张**。点击图片进入对应技能，查看案例和可直接试用的中文指令。
+四个可以单独安装的 AI 视觉创作技能，收录 **40 张海报与 3 版邮票参考样张**。点击图片进入对应技能，查看案例和可直接试用的中文指令。
 
 | 甲壳虫广告海报 | 城市文化记忆邮票 | 意象中国 | 食品饮料海报 |
 | :---: | :---: | :---: | :---: |
-| [![甲壳虫广告海报 · 支架，今天休息。](skills/beetle-poster-director/examples/stand.png)](skills/beetle-poster-director/) | [![城市文化记忆邮票 · 北京](skills/gn-city-cultural-stamp-skill/references/gn-style-anchor-china.png)](skills/gn-city-cultural-stamp-skill/) | [![意象中国 · 连理 · 爱情](skills/yixiang-zhongguo/examples/growth.png)](skills/yixiang-zhongguo/) | [![食品饮料海报 · 慢一点，喝一杯](skills/food-campaign-poster-director/examples/latte.png)](skills/food-campaign-poster-director/) |
+| [![甲壳虫广告海报 · 穹顶音乐厅](skills/beetle-poster-director/gallery/b01.png)](skills/beetle-poster-director/) | [![城市文化记忆邮票 · 北京](skills/gn-city-cultural-stamp-skill/references/gn-style-anchor-china.png)](skills/gn-city-cultural-stamp-skill/) | [![意象中国 · 自由](skills/yixiang-zhongguo/gallery/y13.png)](skills/yixiang-zhongguo/) | [![食品饮料海报 · 冰红茶](skills/food-campaign-poster-director/gallery/f02.png)](skills/food-campaign-poster-director/) |
 
 | 选择技能 | 创作思路 | 独立安装包 |
 | --- | --- | --- |
@@ -23,4 +23,4 @@
 
 ## 关于样张
 
-手机系列是非官方概念广告，邮票为设计参考样张。图中品牌、面值及文案用于创作演示。用于商业发布前，请自行核对产品信息、文字和素材授权。
+广告为创意练习，邮票为设计参考样张。品牌、产品信息及面值仅供展示。商业使用前请核对文案、产品信息及素材授权。
