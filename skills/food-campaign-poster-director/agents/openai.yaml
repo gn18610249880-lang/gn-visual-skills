@@ -1,0 +1,4 @@
+interface:
+  display_name: "食品饮料广告海报导演"
+  short_description: "研究案例并生成中文主视觉的高冲击食品饮料海报"
+  default_prompt: "使用 $food-campaign-poster-director 研究同类案例并生成一张 3:4 食品饮料海报；人物固定单人，选角与强表情跟随受众和产品，动作避免重复，中文为主标题、英文仅作点缀。"
