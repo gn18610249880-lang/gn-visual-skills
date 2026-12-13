@@ -2,22 +2,57 @@
 
 **v1.10.1**　·　[下载独立安装包](https://github.com/gn18610249880-lang/gn-visual-skills/raw/refs/heads/main/downloads/yixiang-zhongguo-v1.10.1.zip)　·　[查看 SKILL.md](SKILL.md)　·　[返回合集](../../)
 
-「两个人各有来处，后来长出共同的年轮。」这张《连理》里，两处树心各自清晰，越往外，年轮越难分开。
+《故乡》里，一根细线从远处回到树木的年轮。《自由》里，一根红线从织物中穿出，走向画外。同样是一根线，牵挂和挣脱却有了不同的方向。
 
-适合诗词、节气和情感主题。先抓住主题里的关系，再找古籍中相通的句子。最后用材质、留白、题字和印章把它们放进同一张画。
+适合诗词、节气和情感主题。先抓住主题里的关系，再找古籍中相通的句子，用材质、留白、题字和印章把它们放进同一张画。
 
-## 案例
+## 作品集 · 15 张
 
-三张作品分别用生长、凿刻和消散来讲述感情、行动与告别。
+本组按主题编排。点击图片可查看原图。
 
-| [连理 · 爱情](examples/growth.png) | [奋斗](examples/stone.png) | [死亡](examples/dust.png) |
-| :--- | :--- | :--- |
-| [![连理 · 爱情](examples/growth.png)](examples/growth.png) | [![奋斗](examples/stone.png)](examples/stone.png) | [![死亡](examples/dust.png)](examples/dust.png) |
-| 两处树心，共同的年轮。 | 凿痕一层叠一层，最后在石头里开出一条路。 | 原本聚成人形的颗粒，在留白中渐渐散开。 |
+### 牵挂与相逢
+
+一根线牵回原点，几根线汇到一扇亮窗，两条光带只相交一瞬。
+
+| 故乡 | 惦记 | 一夕 |
+| :---: | :---: | :---: |
+| [![故乡](gallery/y02.png)](gallery/y02.png) | [![惦记](gallery/y03.png)](gallery/y03.png) | [![一夕](gallery/y06.png)](gallery/y06.png) |
+
+### 人与人之间
+
+两块石头并肩，榫卯彼此承托，金色的细流在方孔上方汇聚。
+
+| 比肩 | 师父 | 发财 |
+| :---: | :---: | :---: |
+| [![比肩](gallery/y04.png)](gallery/y04.png) | [![师父](gallery/y09.png)](gallery/y09.png) | [![发财](gallery/y05.png)](gallery/y05.png) |
+
+### 走出既定的纹路
+
+红线在层层折角中转向，从经纬间抽离，又沿着叶片向上生长。
+
+| 自胜 | 自由 | 成长 |
+| :---: | :---: | :---: |
+| [![自胜](gallery/y07.png)](gallery/y07.png) | [![自由](gallery/y13.png)](gallery/y13.png) | [![成长](gallery/y15.png)](gallery/y15.png) |
+
+### 转折的一刻
+
+暗处合拢的金光、暖色边缘的露珠和纸面卷起的蓝纹，把变化停在将要发生的一瞬。
+
+| 息 | 秋凉 | 起势 |
+| :---: | :---: | :---: |
+| [![息](gallery/y01.png)](gallery/y01.png) | [![秋凉](gallery/y10.png)](gallery/y10.png) | [![起势](gallery/y12.png)](gallery/y12.png) |
+
+### 光与影的边界
+
+深处透出的光、水面上下的倒影和整齐队列里拖出的长影，给想象留出空间。
+
+| 此心光明 | 梦境 | 鬼怪 |
+| :---: | :---: | :---: |
+| [![此心光明](gallery/y08.png)](gallery/y08.png) | [![梦境](gallery/y11.png)](gallery/y11.png) | [![鬼怪](gallery/y14.png)](gallery/y14.png) |
 
 ## 试一试
 
-> $yixiang-zhongguo 以「相守」为题做一张中文艺术海报。表现两个独立的人慢慢拥有共同的时间。请核对古籍原句，保留简短题眼和一句当代中文。
+> $yixiang-zhongguo 以「故乡」为题做一张中文艺术海报。用一根牵回年轮深处的线表达远行与归属。请核对古籍原句，保留简短题眼和一句当代中文。
 
 ## 安装
 
